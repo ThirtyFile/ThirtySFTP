@@ -6,6 +6,17 @@ follow [Semantic Versioning](https://semver.org/) once it reaches 1.0.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-16
+
+### Changed
+- `thirtyssh` 0.3 (was 0.2). Its types are part of the public API through
+  `thirtysftp::ssh`, so code that also depends on `thirtyssh` must move to the
+  same release.
+
+### Security
+- Update the locked dependencies, which replaces versions that were yanked or
+  have advisories.
+
 ## [0.1.0] - 2026-11-23
 
 First release.
